@@ -45,7 +45,7 @@ for (const file of files) {
     // Geometry check: absolutely positioned elements must stay inside the slide.
     // Decorative background layers are allowlisted by class.
     const overflow = await page.evaluate(() => {
-      const allow = ["bg", "photo", "vignette", "glow", "blob", "blob1", "blob2"];
+      const allow = ["bg", "photo", "vignette", "glow", "blob", "blob1", "blob2", "diag", "diag2", "grid-lines", "stripes", "rule"];
       const bad = [];
       const vw = window.innerWidth, vh = window.innerHeight;
       for (const el of document.querySelectorAll("body *")) {

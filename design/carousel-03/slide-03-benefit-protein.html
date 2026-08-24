@@ -1,0 +1,44 @@
+<!doctype html>
+<html data-slide-width="1080" data-slide-height="1350" lang="ru">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../scripts/base.css">
+<style>
+.bg { position:absolute; inset:0; background: linear-gradient(165deg, #1a0708 0%, #3d0d12 60%, #57111a 100%); }
+.glow { position:absolute; bottom:-260px; left:-240px; width:860px; height:860px; border-radius:50%;
+  background: radial-gradient(circle, rgba(255,210,63,.18), transparent 65%); filter: blur(55px); }
+.kicker { position:absolute; top:106px; left:0; right:0; text-align:center;
+  font-family:"Oswald"; font-weight:500; font-size:40px; letter-spacing:6px; color:#ffd23f; }
+.big { position:absolute; top:190px; left:0; right:0; text-align:center;
+  font-family:"Nunito"; font-weight:900; font-size:300px; line-height:1; color:#ffffff; }
+.bigword { position:absolute; top:520px; left:0; right:0; text-align:center;
+  font-family:"Oswald"; font-weight:700; font-size:124px; letter-spacing:16px; color:#ffd23f; }
+.photo-card { position:absolute; top:720px; left:76px; width:540px; height:540px; border-radius:42px;
+  background:#ffffff; overflow:hidden; transform: rotate(3deg); box-shadow: 0 40px 85px rgba(0,0,0,.55); }
+.photo-card img { width:100%; height:100%; object-fit:cover; }
+.chips { position:absolute; top:786px; left:700px; width:310px; display:flex; flex-direction:column; gap:28px; }
+.chips .c { height:112px; border-radius:999px; display:flex; align-items:center; justify-content:center;
+  font-family:"Nunito"; font-weight:800; font-size:40px; color:#1a0708; }
+.c1 { background:#ffd23f; }
+.c2 { background:#ffffff; }
+.foot { position:absolute; top:1100px; left:700px; width:310px; text-align:center;
+  font-family:"Manrope"; font-weight:600; font-size:30px; color:#d8a3a9; line-height:1.3; }
+</style>
+</head>
+<body>
+<!-- check:Oswald:500:ОДНА ПОРЦИЯ 40 Г -->
+<!-- check:Nunito:900:29,6 г 157 3,5 -->
+<!-- check:Oswald:700:БЕЛКА -->
+<!-- check:Manrope:600:74 г белка на 100 г продукта -->
+<div class="bg"></div><div class="glow"></div>
+<div class="kicker">ОДНА ПОРЦИЯ · 40 Г</div>
+<div class="big">29,6 г</div>
+<div class="bigword">БЕЛКА</div>
+<div class="photo-card"><img src="../../assets/scoop-real.png" alt=""></div>
+<div class="chips">
+  <div class="c c1">157 ккал</div>
+  <div class="c c2">3,5 г углеводов</div>
+</div>
+<div class="foot">74 г белка на 100 г продукта</div>
+</body>
+</html>
