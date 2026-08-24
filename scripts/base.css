@@ -1,0 +1,230 @@
+/* ============================================================
+   Design tokens — shared by all slides.
+   Fonts are loaded from local files (offline-safe), with
+   unicode-range so latin glyphs (digits, dashes) and cyrillic
+   glyphs each come from the proper subset of the same family.
+   ============================================================ */
+:root {
+  --ink: #14161c;          /* near-black text */
+  --paper: #ffffff;
+  --brand-yellow: #ffd23f;
+  --brand-green: #2ec27e;
+  --brand-red: #ff4d4d;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { width: 100%; height: 100%; }
+
+body {
+  position: relative;
+  overflow: hidden;
+  font-family: "Manrope", "Arial", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- Fonts (local files, latin + cyrillic ranges) ---------- */
+@font-face {
+  font-family: "Anton";
+  font-style: normal; font-weight: 400;
+  src: url("file:///home/user/tools/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff") format("woff");
+}
+@font-face {
+  font-family: "BebasNeue";
+  font-style: normal; font-weight: 400;
+  src: url("file:///home/user/tools/node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff") format("woff");
+}
+/* Oswald — condensed display, cyrillic OK */
+@font-face {
+  font-family: "Oswald"; font-style: normal; font-weight: 500;
+  src: url("file:///home/user/tools/node_modules/@fontsource/oswald/files/oswald-cyrillic-500-normal.woff") format("woff");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Oswald"; font-style: normal; font-weight: 500;
+  src: url("file:///home/user/tools/node_modules/@fontsource/oswald/files/oswald-latin-500-normal.woff") format("woff");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Oswald"; font-style: normal; font-weight: 600;
+  src: url("file:///home/user/tools/node_modules/@fontsource/oswald/files/oswald-cyrillic-600-normal.woff") format("woff");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Oswald"; font-style: normal; font-weight: 600;
+  src: url("file:///home/user/tools/node_modules/@fontsource/oswald/files/oswald-latin-600-normal.woff") format("woff");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Oswald"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/oswald/files/oswald-cyrillic-700-normal.woff") format("woff");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Oswald"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff") format("woff");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+/* Montserrat — headings, cyrillic OK */
+@font-face {
+  font-family: "Montserrat"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/montserrat/files/montserrat-cyrillic-700-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Montserrat"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Montserrat"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/montserrat/files/montserrat-cyrillic-800-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Montserrat"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Montserrat"; font-style: normal; font-weight: 900;
+  src: url("file:///home/user/tools/node_modules/@fontsource/montserrat/files/montserrat-cyrillic-900-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Montserrat"; font-style: normal; font-weight: 900;
+  src: url("file:///home/user/tools/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+/* Manrope — body, cyrillic OK */
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 400;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-cyrillic-400-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 400;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 600;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-cyrillic-600-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 600;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-cyrillic-700-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-cyrillic-800-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Manrope"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/manrope/files/manrope-latin-800-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+/* Nunito — rounded geometric (Cocomat-style), cyrillic OK */
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/nunito/files/nunito-cyrillic-700-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/nunito/files/nunito-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/nunito/files/nunito-cyrillic-800-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 900;
+  src: url("file:///home/user/tools/node_modules/@fontsource/nunito/files/nunito-cyrillic-900-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Nunito"; font-style: normal; font-weight: 900;
+  src: url("file:///home/user/tools/node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+/* M PLUS Rounded 1c — rounded display, cyrillic OK */
+@font-face {
+  font-family: "MPlusRounded"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-cyrillic-700-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "MPlusRounded"; font-style: normal; font-weight: 700;
+  src: url("file:///home/user/tools/node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "MPlusRounded"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-cyrillic-800-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "MPlusRounded"; font-style: normal; font-weight: 800;
+  src: url("file:///home/user/tools/node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-latin-800-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+@font-face {
+  font-family: "MPlusRounded"; font-style: normal; font-weight: 900;
+  src: url("file:///home/user/tools/node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-cyrillic-900-normal.woff2") format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "MPlusRounded"; font-style: normal; font-weight: 900;
+  src: url("file:///home/user/tools/node_modules/@fontsource/m-plus-rounded-1c/files/m-plus-rounded-1c-latin-900-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+
+/* ---------- Shared components ---------- */
+.slide { position: absolute; inset: 0; }
+
+/* badge / sticker pill */
+.sticker {
+  display: flex; align-items: center; justify-content: center;
+  text-align: center;
+  font-family: "Manrope", sans-serif;
+  border-radius: 999px;
+  line-height: 1.05;
+}
+
+/* chip with light border */
+.chip {
+  display: inline-flex; align-items: center;
+  border-radius: 999px;
+  font-family: "Manrope", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* soft shadow under product photos */
+.photo-shadow { box-shadow: 0 40px 90px rgba(8, 12, 24, 0.35); }
+
+/* page indicator dots */
+.dots { position: absolute; display: flex; gap: 10px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+.dots i.on { width: 34px; border-radius: 999px; }

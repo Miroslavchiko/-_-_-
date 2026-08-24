@@ -1,0 +1,49 @@
+<!doctype html>
+<html data-slide-width="1080" data-slide-height="1350" lang="ru">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../scripts/base.css">
+<style>
+.bg { position:absolute; inset:0; background: linear-gradient(175deg, #f4f8f2 0%, #fbfdf9 55%, #eef6ef 100%); }
+.blob1 { position:absolute; top:-260px; left:-260px; width:880px; height:880px; border-radius:50%;
+  background: radial-gradient(circle, rgba(46,194,126,.18), transparent 65%); filter: blur(40px); }
+.blob2 { position:absolute; bottom:-300px; right:-240px; width:900px; height:900px; border-radius:50%;
+  background: radial-gradient(circle, rgba(22,50,74,.08), transparent 65%); filter: blur(40px); }
+h1 { position:absolute; top:90px; left:0; right:0; text-align:center; margin:0;
+  font-family:"Anton"; font-weight:400; font-size:242px; line-height:.92; letter-spacing:6px; color:#16324a;
+  z-index:3; }
+.acc { position:absolute; top:298px; left:96px; transform: rotate(-8deg);
+  font-family:"BebasNeue"; font-size:112px; letter-spacing:8px; color:#2ec27e; z-index:4; }
+.sub { position:absolute; top:478px; left:0; right:0; text-align:center;
+  font-family:"Manrope"; font-weight:700; font-size:39px; color:#5a6b7e; z-index:3; }
+.jar-card { position:absolute; top:820px; right:64px; width:430px; height:430px; border-radius:44px;
+  background:#ffffff; overflow:hidden; transform: rotate(5deg);
+  box-shadow: 0 30px 70px rgba(22,50,74,.18); border: 2px solid #e3ebe2; }
+.jar-card img { width:100%; height:100%; object-fit:cover; }
+.stickers { position:absolute; top:870px; left:76px; display:flex; flex-direction:column; gap:30px; z-index:4; }
+.st1 { width:330px; height:106px; background:#2ec27e; color:#ffffff; font-family:"Nunito"; font-weight:800; font-size:42px;
+  box-shadow: 0 20px 45px rgba(46,194,126,.30); }
+.st2 { width:330px; height:106px; background:#ffffff; color:#16324a; font-family:"Nunito"; font-weight:800; font-size:42px;
+  border: 3px solid #16324a; }
+.micro { position:absolute; top:1256px; left:0; right:0; text-align:center;
+  font-family:"Oswald"; font-weight:500; font-size:32px; letter-spacing:14px; color:#9fb0a6; z-index:3; }
+</style>
+</head>
+<body>
+<!-- check:Anton:400:PROTEIN -->
+<!-- check:BebasNeue:400:WHEY PROTEIN -->
+<!-- check:Manrope:700:Power Pro Whey Protein · Шоколад -->
+<!-- check:Nunito:800:1000 г 25 порций -->
+<!-- check:Oswald:500:POWER PRO -->
+<div class="bg"></div><div class="blob1"></div><div class="blob2"></div>
+<h1>PROTEIN</h1>
+<div class="acc">WHEY PROTEIN</div>
+<div class="sub">Power Pro Whey Protein · Шоколад</div>
+<div class="jar-card"><img src="../../assets/jar-choco.png" alt=""></div>
+<div class="stickers">
+  <div class="sticker st1">1000 г</div>
+  <div class="sticker st2">25 порций</div>
+</div>
+<div class="micro">POWER PRO</div>
+</body>
+</html>

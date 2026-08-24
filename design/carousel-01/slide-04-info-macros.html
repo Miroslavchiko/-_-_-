@@ -1,0 +1,47 @@
+<!doctype html>
+<html data-slide-width="1080" data-slide-height="1350" lang="ru">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../scripts/base.css">
+<style>
+.bg { position:absolute; inset:0; background: linear-gradient(170deg, #0b0e15 0%, #152037 60%, #1c2b49 100%); }
+.kicker { position:absolute; top:112px; left:0; right:0; text-align:center;
+  font-family:"Oswald"; font-weight:500; font-size:40px; letter-spacing:6px; color:#ffd23f; }
+.title { position:absolute; top:186px; left:0; right:0; text-align:center;
+  font-family:"Oswald"; font-weight:700; font-size:92px; letter-spacing:4px; color:#ffffff; }
+.grid { position:absolute; top:400px; left:56px; width:968px; display:flex; flex-wrap:wrap; gap:24px; }
+.cell { width:472px; height:296px; border-radius:36px; background: rgba(255,255,255,.05);
+  border: 2px solid rgba(255,255,255,.12); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
+.cell .n { font-family:"Nunito"; font-weight:900; font-size:108px; line-height:1; color:#ffffff; }
+.cell .l { font-family:"Manrope"; font-weight:700; font-size:32px; letter-spacing:2px; color:#ffd23f; }
+.jar-card { position:absolute; top:1040px; left:76px; width:300px; height:300px; border-radius:36px;
+  background:#ffffff; overflow:hidden; transform: rotate(3deg); box-shadow: 0 30px 70px rgba(0,0,0,.5); }
+.jar-card img { width:100%; height:100%; object-fit:cover; }
+.side { position:absolute; top:1104px; left:444px; width:560px; }
+.side .b { font-family:"Oswald"; font-weight:600; font-size:62px; color:#ffffff; line-height:1.1; }
+.side .s { margin-top:12px; font-family:"Manrope"; font-weight:600; font-size:33px; color:#8fa0bd; line-height:1.25; }
+</style>
+</head>
+<body>
+<!-- check:Oswald:500:ПИЩЕВАЯ ЦЕННОСТЬ -->
+<!-- check:Oswald:700:КБЖУ НА ПОРЦИЮ 40 Г -->
+<!-- check:Nunito:900:157 29,6 2,7 3,5 -->
+<!-- check:Manrope:700:ккал белки жиры углеводы -->
+<!-- check:Oswald:600:1000 Г В БАНКЕ -->
+<!-- check:Manrope:600:25 порций — 1 порция 40 г -->
+<div class="bg"></div>
+<div class="kicker">ПИЩЕВАЯ ЦЕННОСТЬ</div>
+<div class="title">КБЖУ НА ПОРЦИЮ 40 Г</div>
+<div class="grid">
+  <div class="cell"><div class="n">157</div><div class="l">ккал</div></div>
+  <div class="cell"><div class="n">29,6 г</div><div class="l">белки</div></div>
+  <div class="cell"><div class="n">2,7 г</div><div class="l">жиры</div></div>
+  <div class="cell"><div class="n">3,5 г</div><div class="l">углеводы</div></div>
+</div>
+<div class="jar-card"><img src="../../assets/jar-choco.png" alt=""></div>
+<div class="side">
+  <div class="b">1000 Г<br>В БАНКЕ</div>
+  <div class="s">25 порций<br>1 порция = 40 г</div>
+</div>
+</body>
+</html>
